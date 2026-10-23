@@ -1,8 +1,8 @@
 /* Masri offline cache. The page is fetched fresh when there's a connection (so updates arrive)
    and served from the cache when there isn't; icons and fonts come from the cache first. */
-const V="masri-d48247860b";
+const V="masri-f70d8fd2d9";
 const CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon-maskable-512.png"];
-const FONT_CSS="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Work+Sans:wght@400;500;600;700&display=swap";
+const FONT_CSS="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Reem+Kufi:wght@700&family=Work+Sans:wght@400;500;600;700&display=swap";
 self.addEventListener("install",e=>{e.waitUntil((async()=>{
   const c=await caches.open(V);await c.addAll(CORE);
   try{const r=await fetch(FONT_CSS,{mode:"cors"});
